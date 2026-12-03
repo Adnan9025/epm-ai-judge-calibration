@@ -1,0 +1,15 @@
+﻿{
+  "name": "epm-ai-judge-calibration",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Calibrating an AI Judge to Match Human Review for Construction Project Risk Registers (EPM Research Ideathon 004)",
+  "scripts": {
+    "eval": "node src/evaluate.js",
+    "disagreements": "node src/analyzeDisagreements.js",
+    "compare": "node src/compareRuns.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7"
+  }
+}
