@@ -52,3 +52,7 @@ Raw agreement hides asymmetric failure risk. A naive baseline judge (`v1`) achie
     npm run eval -- prompts/v1_baseline.txt data/stress_set.jsonl
     npm run eval -- prompts/v2_rubric_rules.txt data/stress_set.jsonl
     npm run compare
+
+## Report & Presentation Slides
+- Document 1: https://1drv.ms/u/c/029311772d6a1a33/IQD7H7ha5sqOTaWokKL0tqS3AamWkPAihKlycnkZQrEkIas?e=Xhooer
+- Document 2: https://1drv.ms/b/c/029311772d6a1a33/IQDCd8PxQ2KLSZ0Ko6bmDc5KARson3jKddrRJEkKoPQYH3A?e=iqhrzf
